@@ -28,7 +28,7 @@ def load_records():
 
 def save_records(records):
     with open(FILE_NAME, "w", newline='') as file:
-        fieldnames = ["Roll", "Name", "Sub1", "Sub2", "Sub3", "Sub4", "Sub5", "Total", "Average", "Grade", "GPA"]
+        fieldnames = ["Name", "Roll", "Sub1", "Sub2", "Sub3", "Sub4", "Sub5", "Total", "Average", "Grade", "GPA"]
         writer = csv.DictWriter(file, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(records)
@@ -167,3 +167,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
