@@ -69,7 +69,7 @@ def delete_student():
     records = load_records()
     new_records = [r for r in records if r["Roll"] != roll]
     if len(new_records) == len(records):
-        print("❌ Student not found.")
+        print("Student not found.")
     else:
         save_records(new_records)
         print("Record deleted successfully.\n")
@@ -163,8 +163,9 @@ def main():
             print("👋 Exiting program...")
             break
         else:
-            print("❌ Invalid choice. Try again.\n")
+            print("Invalid choice. Try again.\n")
 
 if __name__ == "__main__":
     main()
+
 
