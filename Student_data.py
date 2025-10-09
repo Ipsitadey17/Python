@@ -160,12 +160,13 @@ def main():
         elif choice == "7":
             highest_and_lowest()
         elif choice == "8":
-            print("👋 Exiting program...")
+            print("Exiting program...")
             break
         else:
             print("Invalid choice. Try again.\n")
 
 if __name__ == "__main__":
     main()
+
 
 
